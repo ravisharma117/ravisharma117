@@ -200,6 +200,9 @@ I take ownership from planning through deployment, communicating clearly with te
 | **Backgammon – Real-Time Multiplayer Board Game** | HTML, Javascript, CSS3, Game Development | <a href="https://www.funnode.com/games/backgammon">🌐 Live</a> &nbsp;·&nbsp; <a href="https://imravithedev.com/projects/6a7f3ec2c65d13adade466d5">📖 Details</a> |
 | **Online PDF Designer** | C#, .Net, CSS3, Javascript, ASP.NET MVC | <a href="https://imravithedev.com/projects/6ab9043bad91195c41ddf9fa">📖 Details</a> |
 | **Photoshop mixing effect app** | C#, .Net, WinForms, Image Processing | <a href="https://imravithedev.com/projects/6ab8fa18ade4c6e672a57762">📖 Details</a> |
+| **Earth Chess** | CSS3, Game Development, HTML5, Javascript, ReactJS | <a href="https://imravithedev.com/projects/6b095ec44d52c983813bb41c">📖 Details</a> |
+| **ELEC SBE: Web Portal and Business Management System** | .Net, ADO.NET, ASP.NET Web Forms, ASMX, Bootstrap | <a href="https://www.elecsbe.com/FrontServer/Default.aspx">🌐 Live</a> &nbsp;·&nbsp; <a href="https://imravithedev.com/projects/6b095d12f7f2d644794c8ec9">📖 Details</a> |
+| **CartoonKart e-commerce Store** | .Net, ASP.NET MVC, ASP.NET Web Forms, Bootstrap, C# | <a href="https://imravithedev.com/projects/6b0949f743b9cfc54ab1d1cd">📖 Details</a> |
 
 <p align="center"><a href="https://imravithedev.com"><b>See every project, with screenshots, on my portfolio →</b></a></p>
 
@@ -209,7 +212,7 @@ I take ownership from planning through deployment, communicating clearly with te
 
 | 🗓️ Experience | 📦 Projects | 🧰 Technologies |
 |:---:|:---:|:---:|
-| **15+ years** | **19** in portfolio | **56+** used across projects |
+| **15+ years** | **22** in portfolio | **63+** used across projects |
 
 ---
 
