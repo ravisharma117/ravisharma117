@@ -167,14 +167,37 @@ I take ownership from planning through deployment, communicating clearly with te
 <p><a href="https://imravithedev.com/projects/6ab9031aad91195c41ddf9f9">📖 Details</a></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://imravithedev.com/projects/6b09a057f765dfbe4710f9f2"><img src="https://res.cloudinary.com/wfg6a2xq/image/upload/c_fill,g_auto,w_420,h_236,f_jpg,q_auto/v1795792990/naxits/projects/6b09a057f765dfbe4710f9f2/4-0f64a001.webp" width="100%" alt="HoopyLoopy: Social Contest and Rewards Platform" /></a><br />
+<h3>HoopyLoopy: Social Contest and Rewards Platform</h3>
+<p>HoopyLoopy is a responsive web platform that lets users share contests on social networks to earn reward points called “Hoopies” and win prizes.</p>
+<p><img src="https://img.shields.io/badge/.Net-334155?style=flat-square" alt=".Net" /> <img src="https://img.shields.io/badge/C%23-334155?style=flat-square" alt="C#" /> <img src="https://img.shields.io/badge/ASP.NET%20MVC-334155?style=flat-square" alt="ASP.NET MVC" /> <img src="https://img.shields.io/badge/Entity%20Framework-334155?style=flat-square" alt="Entity Framework" /> <img src="https://img.shields.io/badge/Bootstrap-334155?style=flat-square" alt="Bootstrap" /> <img src="https://img.shields.io/badge/HTML-334155?style=flat-square" alt="HTML" /></p>
+<p><a href="https://imravithedev.com/projects/6b09a057f765dfbe4710f9f2">📖 Details</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://imravithedev.com/projects/6b095ec44d52c983813bb41c"><img src="https://res.cloudinary.com/wfg6a2xq/image/upload/c_fill,g_auto,w_420,h_236,f_jpg,q_auto/v1795776202/naxits/projects/6b095ec44d52c983813bb41c/1-90da9d07.webp" width="100%" alt="Earth Chess" /></a><br />
+<h3>Earth Chess</h3>
+<p>Earth Chess is an online multiplayer chess platform that organizes games around real‑world locations.</p>
+<p><img src="https://img.shields.io/badge/CSS3-334155?style=flat-square" alt="CSS3" /> <img src="https://img.shields.io/badge/Game%20Development-334155?style=flat-square" alt="Game Development" /> <img src="https://img.shields.io/badge/HTML5-334155?style=flat-square" alt="HTML5" /> <img src="https://img.shields.io/badge/Javascript-334155?style=flat-square" alt="Javascript" /> <img src="https://img.shields.io/badge/ReactJS-334155?style=flat-square" alt="ReactJS" /> <img src="https://img.shields.io/badge/NodeJS-334155?style=flat-square" alt="NodeJS" /></p>
+<p><a href="https://imravithedev.com/projects/6b095ec44d52c983813bb41c">📖 Details</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://imravithedev.com/projects/6b095d12f7f2d644794c8ec9"><img src="https://res.cloudinary.com/wfg6a2xq/image/upload/c_fill,g_auto,w_420,h_236,f_jpg,q_auto/v1795775768/naxits/projects/6b095d12f7f2d644794c8ec9/8-eadb5c3f.webp" width="100%" alt="ELEC SBE: Web Portal and Business Management System" /></a><br />
+<h3>ELEC SBE: Web Portal and Business Management System</h3>
+<p>ELEC SBE is a French electrical contracting firm.</p>
+<p><img src="https://img.shields.io/badge/.Net-334155?style=flat-square" alt=".Net" /> <img src="https://img.shields.io/badge/ADO.NET-334155?style=flat-square" alt="ADO.NET" /> <img src="https://img.shields.io/badge/ASP.NET%20Web%20Forms-334155?style=flat-square" alt="ASP.NET Web Forms" /> <img src="https://img.shields.io/badge/ASMX-334155?style=flat-square" alt="ASMX" /> <img src="https://img.shields.io/badge/Bootstrap-334155?style=flat-square" alt="Bootstrap" /> <img src="https://img.shields.io/badge/CSS3-334155?style=flat-square" alt="CSS3" /></p>
+<p><a href="https://www.elecsbe.com/FrontServer/Default.aspx">🌐 Live</a> &nbsp;·&nbsp; <a href="https://imravithedev.com/projects/6b095d12f7f2d644794c8ec9">📖 Details</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://imravithedev.com/projects/6ab9c9536ff79518bc9a83e4"><img src="https://res.cloudinary.com/wfg6a2xq/image/upload/c_fill,g_auto,w_420,h_236,f_jpg,q_auto/v1790560598/naxits/projects/6ab9c9536ff79518bc9a83e4/vehical-identify-0b38ff57.webp" width="100%" alt="CyberTek Logistics - Yard Management System" /></a><br />
 <h3>CyberTek Logistics - Yard Management System</h3>
 <p>CyberTek Logistics is a logistics and warehouse management solution focused on integrating backend business processes with YMS (Yard Management System) ,…</p>
 <p><img src="https://img.shields.io/badge/C%23-334155?style=flat-square" alt="C#" /> <img src="https://img.shields.io/badge/.Net-334155?style=flat-square" alt=".Net" /> <img src="https://img.shields.io/badge/Embedded%20SDK%20Integration-334155?style=flat-square" alt="Embedded SDK Integration" /></p>
 <p><a href="https://imravithedev.com/projects/6ab9c9536ff79518bc9a83e4">📖 Details</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://imravithedev.com/projects/6ab9c81b6ff79518bc9a83e3"><img src="https://res.cloudinary.com/wfg6a2xq/image/upload/c_fill,g_auto,w_420,h_236,f_jpg,q_auto/v1790560289/naxits/projects/6ab9c81b6ff79518bc9a83e3/mockup-ebf78891.webp" width="100%" alt="SilverSprints" /></a><br />
 <h3>SilverSprints</h3>
@@ -182,7 +205,6 @@ I take ownership from planning through deployment, communicating clearly with te
 <p><img src="https://img.shields.io/badge/C%2B%2B-334155?style=flat-square" alt="C++" /> <img src="https://img.shields.io/badge/.Net-334155?style=flat-square" alt=".Net" /> <img src="https://img.shields.io/badge/Cinder%20Framework-334155?style=flat-square" alt="Cinder Framework" /> <img src="https://img.shields.io/badge/Arduino-334155?style=flat-square" alt="Arduino" /> <img src="https://img.shields.io/badge/Embedded%20SDK%20Integration-334155?style=flat-square" alt="Embedded SDK Integration" /></p>
 <p><a href="https://imravithedev.com/projects/6ab9c81b6ff79518bc9a83e3">📖 Details</a></p>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -200,8 +222,7 @@ I take ownership from planning through deployment, communicating clearly with te
 | **Backgammon – Real-Time Multiplayer Board Game** | HTML, Javascript, CSS3, Game Development | <a href="https://www.funnode.com/games/backgammon">🌐 Live</a> &nbsp;·&nbsp; <a href="https://imravithedev.com/projects/6a7f3ec2c65d13adade466d5">📖 Details</a> |
 | **Online PDF Designer** | C#, .Net, CSS3, Javascript, ASP.NET MVC | <a href="https://imravithedev.com/projects/6ab9043bad91195c41ddf9fa">📖 Details</a> |
 | **Photoshop mixing effect app** | C#, .Net, WinForms, Image Processing | <a href="https://imravithedev.com/projects/6ab8fa18ade4c6e672a57762">📖 Details</a> |
-| **Earth Chess** | CSS3, Game Development, HTML5, Javascript, ReactJS | <a href="https://imravithedev.com/projects/6b095ec44d52c983813bb41c">📖 Details</a> |
-| **ELEC SBE: Web Portal and Business Management System** | .Net, ADO.NET, ASP.NET Web Forms, ASMX, Bootstrap | <a href="https://www.elecsbe.com/FrontServer/Default.aspx">🌐 Live</a> &nbsp;·&nbsp; <a href="https://imravithedev.com/projects/6b095d12f7f2d644794c8ec9">📖 Details</a> |
+| **Zodiac App** | C#, .Net, ASP.NET MVC, Entity Framework, ADO.NET | <a href="https://imravithedev.com/projects/6b09997b04d14ebce0ee979e">📖 Details</a> |
 | **CartoonKart e-commerce Store** | .Net, ASP.NET MVC, ASP.NET Web Forms, Bootstrap, C# | <a href="https://imravithedev.com/projects/6b0949f743b9cfc54ab1d1cd">📖 Details</a> |
 
 <p align="center"><a href="https://imravithedev.com"><b>See every project, with screenshots, on my portfolio →</b></a></p>
@@ -212,7 +233,7 @@ I take ownership from planning through deployment, communicating clearly with te
 
 | 🗓️ Experience | 📦 Projects | 🧰 Technologies |
 |:---:|:---:|:---:|
-| **15+ years** | **22** in portfolio | **63+** used across projects |
+| **15+ years** | **24** in portfolio | **66+** used across projects |
 
 ---
 
